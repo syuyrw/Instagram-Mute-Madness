@@ -1,0 +1,37 @@
+.chaotic-btn-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Allows clicking video if not hitting a button */
+    z-index: 9999;
+}
+
+.custom-mute-btn.chaotic-style {
+    position: absolute;
+    pointer-events: auto; /* Re-enable clicks for the buttons */
+    padding: 6px 10px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.custom-mute-btn.chaotic-style:active {
+    transform: scale(0.9);
+}
+
+/* Target the SVG icons for Audio/Mute/Unmute and hide their parent buttons */
+button:has(svg[aria-label*="Audio"]),
+button:has(svg[aria-label*="Mute"]),
+button:has(svg[aria-label*="Unmute"]) {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+/* Fallback: Target common classes Instagram uses for these buttons */
+div[role="button"] svg[aria-label*="Audio"],
+div[role="button"] svg[aria-label*="Mute"] {
+    display: none !important;
+}

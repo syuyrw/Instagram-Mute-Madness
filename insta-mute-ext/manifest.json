@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "InstaReels Muter",
+    "version": "1.0",
+    "description": "Adds a dedicated mute button to Instagram Reels.",
+    "permissions": ["activeTab"],
+    "content_scripts": [
+        {
+            "matches": ["https://www.instagram.com/*"],
+            "js": ["content.js"],
+            "css": ["styles.css"]
+        }
+    ]
+}
