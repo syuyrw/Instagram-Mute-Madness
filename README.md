@@ -2,7 +2,7 @@
 Automatically mutes audio for Instagram Reels while browsing to provide a quieter, more controlled user experience.
 
 How to Install the InstaReels Muter (Early Access)
-Download and Unzip: Download the folder/ZIP I sent you and make sure it’s extracted to a folder on your computer.
+Download and Unzip: Download this repo, and make sure it’s extracted to a folder on your computer.
 
 Open Extensions: In your Chrome browser, type chrome://extensions/ into the address bar.
 
